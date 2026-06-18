@@ -1,6 +1,6 @@
 # Intro to Agentic Development
 
-Hello! I made this repo to act as an introductory guide to agentic development. This means coding with the help of Agents or LLMs (ChatGPT,Claude,Gemini).
+Hello! I made this as an introductory guide to agentic development. This means coding with the help of Agents or LLMs (ChatGPT,Claude,Gemini).
 
 Since ChatGPT was released, software development has changed very quickly and is still changing. LLMs can be a huge help for coding, but they are also unpredictable. If they are wrong, they can slow us down or even cause damage.
 
