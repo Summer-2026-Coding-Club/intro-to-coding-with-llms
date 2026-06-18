@@ -92,7 +92,7 @@ Confidence: 99%
 You do not need to format your prompts like this. Something similar to this is what happens behind the scenes when you use ChatGPT or Claude, they add this extra stuff like system instructions because it performs better. There is not one single best way to format prompts, but when the agent/LLM cannot solve my task or answer correctly, adding examples or asking for its reasoning can be very helpful.
 ## IDE / Agent Apps
 
-An IDE is the app where programmers write code. VS Code is one popular IDE. Many coding agents can plug into an IDE, which means the agent can see your project files while you work.
+Many coding agents can plug into an IDE, which means the agent can see your project files while you work.
 
 There are three common ways to use a coding agent:
 
@@ -125,11 +125,9 @@ Another great thing you can do with agents is build your own. This is different 
 
 The [OpenAI Agents SDK](https://developers.openai.com/api/docs/guides/agents) is one way to build agents with Python or TypeScript. It helps you create agents, give them tools, add handoffs, add guardrails, and inspect traces. Other popular options include [LangGraph](https://www.langchain.com/langgraph), [LlamaIndex agents](https://developers.llamaindex.ai/python/framework/use_cases/agents/), [CrewAI](https://docs.crewai.com/), and [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/).
 
-This guide is not focused on building agents from scratch. It is mostly about using agents that already exist for coding, learning how to prompt them, and understanding enough to stay in control.
+## Important take away
 
-## End
-
-There are no stupid questions to ask an LLM or agent. That is what they are for. Sometimes I ask for huge file changes. Sometimes I ask it to change one word. Both are fine.
+There are no stupid questions to ask an LLM or agent. That is what they are for. Sometimes I ask for huge file changes. Sometimes I ask it to change one word. Sometimes I ask it to explain the same thing in many different ways before I understand.
 
 The only real problem is when you and the agent are not on the same page. For example, if you say:
 
